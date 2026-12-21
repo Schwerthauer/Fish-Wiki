@@ -1,0 +1,19 @@
+Fisch Wiki lokal öffnen
+
+Öffne Fisch-Wiki-local.html in einem aktuellen Browser. Wenn die alte Version noch geöffnet ist, lade den Tab mit Strg+R neu. Fisch-Wiki.html enthält dieselbe Ausgabe. Beide Dateien funktionieren eigenständig und sind auf Englisch.
+
+Unter Home → Event timers siehst du die nächsten Termine in deiner Zeitzone. Mit „Show UTC“ wechselst du zur Weltzeit. Die Uhr nutzt die Systemzeit deines Geräts. Jagdfenster können bei erschöpftem Vorrat früher enden. „Next update“ ist eine Schätzung nach dem Wochenrhythmus. Die lokale Datei erhält keine neuen Ankündigungen. „More timers, hunt odds & sources“ enthält weitere Termine, Hinweise zu abweichenden Angaben und Quellen.
+
+Öffne „Weather tracker“ und klicke bei Sonnenaufgang auf „Day began“ oder bei Sonnenuntergang auf „Night began“. Falls der Wechsel schon etwas zurückliegt, trage vorher die verstrichene Echtzeit in Minuten und Sekunden ein. Die Anzeige schätzt den nächsten möglichen Wetterwechsel. Der Server lost das Wetter aus. Nach einem Serverwechsel oder einem Zeitsprung musst du die Uhr neu abgleichen. Nach zwei Stunden läuft der Abgleich aus.
+
+Im Bestiary findest du 1.836 Einträge aus der Fisch-Kategorie. Dazu zählen auch fangbare Objekte, zeitlich begrenzte, spezielle und entfernte Fänge. Die Zahl ist kein Zielwert für die Sammlung im Spiel. „Any“ steht für keine bekannte Präferenz. Bei einigen Eventfängen unterscheidet sich die Fanggruppe von der angezeigten Seltenheit.
+
+Unter Locations kannst du Gebiete, frühere Events und weitere Quellen suchen. Die Ortsseite verlinkt auf die dort zugeordneten Fänge, Ruten, Mutationen und Quests. Für Mutationen zählen auch die Orte zugehöriger Ruten. Die genauen Bedingungen stehen auf der Detailseite.
+
+Rods zeigt 291 Ruten. Mutations enthält 408 Mutationen und 6 Attribute. Bei 20 Einträgen ohne Bild im Wiki wird die belegte Textfarbe angezeigt. Die Farben stammen aus den Tabellen und Stilvorlagen des Official Fisch Wiki.
+
+Klicke in einer Rute auf „How to get it“, um zur Anleitung zu springen. Bei 33 Rezepten kannst du Zutaten getrennt von den Schritten und dem Besitz der Rute abhaken. „Unavailable in this edition“ kennzeichnet frühere Bezugswege. Die Beschaffung ist auch für Ruten beschrieben, die nur für bestimmte Personen oder während eines Events erhältlich waren.
+
+Quests erfasst die 438 im Wiki gelisteten Quest-NPCs mit 902 Aufgabenblöcken sowie zusätzliche Weltaufgaben und Winter-Guides. Einige Figuren sind nur Ansprechpartner. Nicht jeder Aufgabenblock ist eine eigene Questreihe. Du kannst einzelne Schritte abhaken. Fortschritt und Lesezeichen bleiben lokal im Browser, sofern dieser das Speichern für lokale Dateien erlaubt.
+
+Datenstand 21. Dezember 2026. Die lokale Version benötigt keinen Server. Nur externe Quellenlinks brauchen Internet. Der Stand ist eine Momentaufnahme, keine Live-Abfrage bei Roblox. Spielwerte und Verfügbarkeit können sich ändern. Die Quellen findest du unter Sources und beim jeweiligen Eintrag.

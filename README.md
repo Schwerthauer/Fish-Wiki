@@ -4,6 +4,8 @@
 
 In [Yoricks Rätseln](https://schwerthauer.github.io/Fish-Wiki/#artikel/quest-yorick-0) und anderen Aufgaben kannst du farbig unterstrichene Namen direkt öffnen. Fische tragen ihre Seltenheitsfarbe, Mutationen ihre eigene Farbe oder ihren Farbverlauf. Mit „Zurück“ im Browser kommst du zur geöffneten Lösung zurück.
 
+[Abaia Hunt](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-abaia-hunt) und [Power Burst](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-power-burst) zeigen, wie die neuen Eventseiten aufgebaut sind. Die Infobox enthält die wichtigsten Werte. Die Anleitung erklärt Auslöser, Ablauf und Besonderheiten. Lange Fanglisten sind aufklappbar. Die Wetter- und Shop-Timer auf der Startseite führen zu den jeweiligen Artikeln. Die Angaben sind eine Momentaufnahme. Die Wiki fragt keinen laufenden Spielserver ab.
+
 Die Startseite führt zu 27 Bereichen einschließlich der Rechner für Fischwert, Aquarium und XP. Im Rutenprofil zeigt „How to get it“ die Ansprechpartner und den Weg zur Rute. Öffne einzelne Hinweise unter „Puzzle solutions“. Mit „Reveal all“ kannst du die Lösungen des Abschnitts gemeinsam anzeigen.
 
 Öffne unter [Fishing Rods](https://schwerthauer.github.io/Fish-Wiki/#ruten) auf einer Karte „Ability“ oder springe im Rutenprofil mit „Ability ↓“ zum vollständigen Abschnitt. „All abilities“ filtert nach Effekten. Du kannst im Suchfeld auch Namen wie „Banked Catches“ eingeben. Bei 18 Ruten nennt das Official Fisch Wiki keine besondere Fähigkeit. „Unknown“ und „unverified“ kennzeichnen fehlende oder unbestätigte Angaben.

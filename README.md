@@ -2,6 +2,10 @@
 
 [Zur Wiki](https://schwerthauer.github.io/Fish-Wiki/) · [Ruten mit NPCs](https://schwerthauer.github.io/Fish-Wiki/#ruten?route=npc) · [Rätsel](https://schwerthauer.github.io/Fish-Wiki/#ruten?route=puzzle)
 
+Die [Ortsübersicht](https://schwerthauer.github.io/Fish-Wiki/#orte) trennt Inseln, Untergebiete, zeitlich begrenzte Gebiete, Jagden, Events, weitere Orte, entfernte Orte und sonstige Quellen. Mit „All features“ findest du gezielt Orte mit GPS, Fanglisten oder Bestiarium-Belohnungen. Die Zahlen einer Region schließen ihre Untergebiete ein. Jeder Eintrag zählt pro Region einmal.
+
+Öffne zum Beispiel [Moosewood](https://schwerthauer.github.io/Fish-Wiki/#place/Moosewood) und klappe unter „Fishing spots“ die Docks auf. Die Fischnamen führen direkt zu den Profilen. Ortslisten können Eventfänge und Gegenstände enthalten. Für die Belohnung zählt dein Bestiarium im Spiel. [Northern Expedition](https://schwerthauer.github.io/Fish-Wiki/#place/Northern%20Expedition) zeigt die Koordinaten für das Portal und das Ziel getrennt an.
+
 In [Yoricks Rätseln](https://schwerthauer.github.io/Fish-Wiki/#artikel/quest-yorick-0) und anderen Aufgaben kannst du farbig unterstrichene Namen direkt öffnen. Fische tragen ihre Seltenheitsfarbe, Mutationen ihre eigene Farbe oder ihren Farbverlauf. Mit „Zurück“ im Browser kommst du zur geöffneten Lösung zurück.
 
 [Abaia Hunt](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-abaia-hunt) und [Power Burst](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-power-burst) zeigen, wie die neuen Eventseiten aufgebaut sind. Die Infobox enthält die wichtigsten Werte. Die Anleitung erklärt Auslöser, Ablauf und Besonderheiten. Lange Fanglisten sind aufklappbar. Die Wetter- und Shop-Timer auf der Startseite führen zu den jeweiligen Artikeln. Die Angaben sind eine Momentaufnahme. Die Wiki fragt keinen laufenden Spielserver ab.

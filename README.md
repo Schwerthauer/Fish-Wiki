@@ -1,4 +1,12 @@
-Fisch Wiki lokal öffnen
+# Fisch Wiki
+
+[Zur Wiki](https://schwerthauer.github.io/Fish-Wiki/) · [Ruten mit NPCs](https://schwerthauer.github.io/Fish-Wiki/#ruten?route=npc) · [Rätsel](https://schwerthauer.github.io/Fish-Wiki/#ruten?route=puzzle)
+
+Die Startseite führt zu 27 Bereichen einschließlich der Rechner für Fischwert, Aquarium und XP. Im Rutenprofil zeigt „How to get it“ die Ansprechpartner und den Weg zur Rute. Öffne einzelne Hinweise unter „Puzzle solutions“. Mit „Reveal all“ kannst du die Lösungen des Abschnitts gemeinsam anzeigen.
+
+Die Webversion benötigt `index.html` und den Ordner `images` im selben Verzeichnis. Für die Offlineausgabe gibt es eine eigene HTML-Datei mit eingebetteten Bildern.
+
+## Lokale Ausgabe
 
 Öffne Fisch-Wiki-local.html in einem aktuellen Browser. Wenn die alte Version noch geöffnet ist, lade den Tab mit Strg+R neu. Fisch-Wiki.html enthält dieselbe Ausgabe. Beide Dateien funktionieren eigenständig und sind auf Englisch.
 
@@ -14,6 +22,8 @@ Rods zeigt 291 Ruten. Mutations enthält 408 Mutationen und 6 Attribute. Bei 20 
 
 Klicke in einer Rute auf „How to get it“, um zur Anleitung zu springen. Bei 33 Rezepten kannst du Zutaten getrennt von den Schritten und dem Besitz der Rute abhaken. „Unavailable in this edition“ kennzeichnet frühere Bezugswege. Die Beschaffung ist auch für Ruten beschrieben, die nur für bestimmte Personen oder während eines Events erhältlich waren.
 
-Quests erfasst die 438 im Wiki gelisteten Quest-NPCs mit 902 Aufgabenblöcken sowie zusätzliche Weltaufgaben und Winter-Guides. Einige Figuren sind nur Ansprechpartner. Nicht jeder Aufgabenblock ist eine eigene Questreihe. Du kannst einzelne Schritte abhaken. Fortschritt und Lesezeichen bleiben lokal im Browser, sofern dieser das Speichern für lokale Dateien erlaubt.
+Quests erfasst die 438 im Wiki gelisteten Quest-NPCs mit Aufgabenblöcken sowie zusätzliche Weltaufgaben und Winter-Guides. Einige Figuren sind nur Ansprechpartner. Nicht jeder Aufgabenblock ist eine eigene Questreihe. Du kannst einzelne Schritte abhaken. Fortschritt und Lesezeichen bleiben lokal im Browser, sofern dieser das Speichern für lokale Dateien erlaubt.
 
-Datenstand 21. Dezember 2026. Die lokale Version benötigt keinen Server. Nur externe Quellenlinks brauchen Internet. Der Stand ist eine Momentaufnahme, keine Live-Abfrage bei Roblox. Spielwerte und Verfügbarkeit können sich ändern. Die Quellen findest du unter Sources und beim jeweiligen Eintrag.
+Datenstand 22. Dezember 2026. Die lokale Version benötigt keinen Server. Nur externe Quellenlinks brauchen Internet. Der Stand ist eine Momentaufnahme, keine Live-Abfrage bei Roblox. Spielwerte und Verfügbarkeit können sich ändern. Die Quellen findest du unter Sources und beim jeweiligen Eintrag.
+
+Daten, angepasste Questbeschreibungen und Bildvorlagen stammen vom [Official Fisch Wiki](https://fischipedia.org/wiki/Main_Page) und den beim jeweiligen Eintrag verlinkten Quellen. Für die übernommenen und bearbeiteten Wiki-Inhalte gilt [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Die Rechte an Spielgrafiken liegen bei ihren jeweiligen Urhebern.

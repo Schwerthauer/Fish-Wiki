@@ -4,6 +4,8 @@
 
 Die Startseite führt zu 27 Bereichen einschließlich der Rechner für Fischwert, Aquarium und XP. Im Rutenprofil zeigt „How to get it“ die Ansprechpartner und den Weg zur Rute. Öffne einzelne Hinweise unter „Puzzle solutions“. Mit „Reveal all“ kannst du die Lösungen des Abschnitts gemeinsam anzeigen.
 
+Öffne unter [Fishing Rods](https://schwerthauer.github.io/Fish-Wiki/#ruten) auf einer Karte „Ability“ oder springe im Rutenprofil mit „Ability ↓“ zum vollständigen Abschnitt. „All abilities“ filtert nach Effekten. Du kannst im Suchfeld auch Namen wie „Banked Catches“ eingeben. Bei 18 Ruten nennt das Official Fisch Wiki keine besondere Fähigkeit. „Unknown“ und „unverified“ kennzeichnen fehlende oder unbestätigte Angaben.
+
 Die Webversion benötigt `index.html` und den Ordner `images` im selben Verzeichnis. Für die Offlineausgabe gibt es eine eigene HTML-Datei mit eingebetteten Bildern.
 
 ## Lokale Ausgabe

@@ -6,6 +6,8 @@ Die [Ortsübersicht](https://schwerthauer.github.io/Fish-Wiki/#orte) trennt Inse
 
 Öffne zum Beispiel [Moosewood](https://schwerthauer.github.io/Fish-Wiki/#place/Moosewood) und klappe unter „Fishing spots“ die Docks auf. Die Fischnamen führen direkt zu den Profilen. Ortslisten können Eventfänge und Gegenstände enthalten. Für die Belohnung zählt dein Bestiarium im Spiel. [Northern Expedition](https://schwerthauer.github.io/Fish-Wiki/#place/Northern%20Expedition) zeigt die Koordinaten für das Portal und das Ziel getrennt an.
 
+Der Stand vom 25. Dezember 2026 umfasst [Merrylight Meadow](https://schwerthauer.github.io/Fish-Wiki/#place/Merrylight%20Meadow) und den Hotfix 2.15.3.1. Die neuen Seiten führen durch die Lamplighter-Quest, die neun Fänge der Wiese, die Freischaltung von Fairylight Line, die Hydra-Jagd und die Weihnachtsbelohnungen. Die Codes wechseln anhand der dokumentierten UTC-Ablaufzeiten automatisch zu „Expired“, wenn die Liste geöffnet wird. Fehlende Originalbilder und unbestätigte Fangwerte sind an den jeweiligen Einträgen gekennzeichnet.
+
 In [Yoricks Rätseln](https://schwerthauer.github.io/Fish-Wiki/#artikel/quest-yorick-0) und anderen Aufgaben kannst du farbig unterstrichene Namen direkt öffnen. Fische tragen ihre Seltenheitsfarbe, Mutationen ihre eigene Farbe oder ihren Farbverlauf. Mit „Zurück“ im Browser kommst du zur geöffneten Lösung zurück.
 
 [Abaia Hunt](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-abaia-hunt) und [Power Burst](https://schwerthauer.github.io/Fish-Wiki/#artikel/events-power-burst) zeigen, wie die neuen Eventseiten aufgebaut sind. Die Infobox enthält die wichtigsten Werte. Die Anleitung erklärt Auslöser, Ablauf und Besonderheiten. Lange Fanglisten sind aufklappbar. Die Wetter- und Shop-Timer auf der Startseite führen zu den jeweiligen Artikeln. Die Angaben sind eine Momentaufnahme. Die Wiki fragt keinen laufenden Spielserver ab.
@@ -28,12 +30,12 @@ Im Bestiary findest du 1.836 Einträge aus der Fisch-Kategorie. Dazu zählen auc
 
 Unter Locations kannst du Gebiete, frühere Events und weitere Quellen suchen. Die Ortsseite verlinkt auf die dort zugeordneten Fänge, Ruten, Mutationen und Quests. Für Mutationen zählen auch die Orte zugehöriger Ruten. Die genauen Bedingungen stehen auf der Detailseite.
 
-Rods zeigt 291 Ruten. Mutations enthält 408 Mutationen und 6 Attribute. Bei 20 Einträgen ohne Bild im Wiki wird die belegte Textfarbe angezeigt. Die Farben stammen aus den Tabellen und Stilvorlagen des Official Fisch Wiki.
+Rods zeigt 293 Ruten. Mutations enthält 409 Mutationen und 6 Attribute. Für Mutationen mit dokumentierter Farbe zeigt die Wiki diese auch ohne Vorschaubild an. Die Farben stammen aus den Tabellen und Stilvorlagen des Official Fisch Wiki.
 
 Klicke in einer Rute auf „How to get it“, um zur Anleitung zu springen. Bei 33 Rezepten kannst du Zutaten getrennt von den Schritten und dem Besitz der Rute abhaken. „Unavailable in this edition“ kennzeichnet frühere Bezugswege. Die Beschaffung ist auch für Ruten beschrieben, die nur für bestimmte Personen oder während eines Events erhältlich waren.
 
 Quests erfasst die 438 im Wiki gelisteten Quest-NPCs mit Aufgabenblöcken sowie zusätzliche Weltaufgaben und Winter-Guides. Einige Figuren sind nur Ansprechpartner. Nicht jeder Aufgabenblock ist eine eigene Questreihe. Du kannst einzelne Schritte abhaken. Fortschritt und Lesezeichen bleiben lokal im Browser, sofern dieser das Speichern für lokale Dateien erlaubt.
 
-Datenstand 22. Dezember 2026. Die lokale Version benötigt keinen Server. Nur externe Quellenlinks brauchen Internet. Der Stand ist eine Momentaufnahme, keine Live-Abfrage bei Roblox. Spielwerte und Verfügbarkeit können sich ändern. Die Quellen findest du unter Sources und beim jeweiligen Eintrag.
+Datenstand 25. Dezember 2026. Die lokale Version benötigt keinen Server. Nur externe Quellenlinks brauchen Internet. Der Stand ist eine Momentaufnahme, keine Live-Abfrage bei Roblox. Spielwerte und Verfügbarkeit können sich ändern. Die Quellen findest du unter Sources und beim jeweiligen Eintrag.
 
 Daten, angepasste Questbeschreibungen und Bildvorlagen stammen vom [Official Fisch Wiki](https://fischipedia.org/wiki/Main_Page) und den beim jeweiligen Eintrag verlinkten Quellen. Für die übernommenen und bearbeiteten Wiki-Inhalte gilt [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Die Rechte an Spielgrafiken liegen bei ihren jeweiligen Urhebern.
